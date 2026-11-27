@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="232" viewBox="0 0 1000 232" role="img" aria-labelledby="title desc">
+  <title id="title">Kaizen: One more rep. One more round. One more chapter.</title>
+  <desc id="desc">Three editorial panels show a barbell, a Muay Thai glove, and an open book. The footer reads small steps, steady progress.</desc>
+  <defs>
+    <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#181713"/>
+    </pattern>
+  </defs>
+
+  <path d="M0 0h1000v232H0z" fill="#181713"/>
+  <path d="M12 12h318v151H12z" fill="#d9ff43"/>
+  <path d="M341 12h318v151H341z" fill="#2949e8"/>
+  <path d="M670 12h318v151H670z" fill="#fff3d5"/>
+  <path d="M12 139h318v24H12zM341 139h318v24H341zM670 139h318v24H670z" fill="url(#dots)" opacity=".6"/>
+  <path d="M12 139h318m11 0h318m11 0h318" stroke="#181713" stroke-width="3"/>
+
+  <g font-family="monospace" font-size="24" font-weight="700" letter-spacing="1.5">
+    <text x="31" y="49" fill="#181713">ONE MORE</text>
+    <text x="360" y="49" fill="#fff3d5">ONE MORE</text>
+    <text x="689" y="49" fill="#181713">ONE MORE</text>
+  </g>
+  <g font-family="'Arial Black', Arial, 'Liberation Sans', sans-serif" font-size="53" font-weight="900" letter-spacing="-1.6">
+    <text x="29" y="113" fill="#181713">REP</text>
+    <text x="358" y="113" fill="#fff3d5">ROUND</text>
+    <text x="687" y="113" fill="#181713">CHAPTER</text>
+  </g>
+
+  <g transform="translate(247 86) rotate(-16)" stroke="#181713" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-56 0H56" stroke-width="8"/>
+    <path d="M-48-17h13v34h-13zM35-17h13v34H35z" fill="#fff3d5"/>
+    <path d="M-36-28h17v56h-17zM19-28h17v56H19z" fill="#2949e8"/>
+    <path d="M-43-41v-9m-5 4h10m71 89v10m-5-5h10" stroke-width="3"/>
+  </g>
+  <g transform="translate(589 46) rotate(16 26 34)" stroke="#181713" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 53 6 42C-5 35-2 19 7 22 6 5 20-3 36 0c17 3 27 15 24 28-1 7-4 11-9 17l-2 15Z" fill="#d9ff43"/>
+    <path d="M7 22c6-1 11 4 12 9m-3-15c6-7 20-8 28-2m-29 31c11-6 23-6 36-2" fill="none" stroke-width="3"/>
+    <path d="m8 52 43 2-2 16-39-1Z" fill="#fff3d5"/>
+  </g>
+  <g transform="translate(935 47) rotate(-12) scale(.86)" stroke="#181713" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-33-23q16-7 33 4 17-11 33-4v39q-16-4-33 6-17-10-33-6Z" fill="#2949e8"/>
+    <path d="M-29-27q15-5 29 7 14-12 29-7V9Q14 6 0 17-14 6-29 9Z" fill="#d9ff43"/>
+    <path d="M0-20v37m-21-34q8 0 14 4m-14 4q8 0 14 4m28-12q-8 0-14 4m14 4q-8 0-14 4" fill="none" stroke-width="2"/>
+  </g>
+
+  <path d="M12 176h976v44H12z" fill="#fff3d5"/>
+  <path d="M12 176h160v44H12z" fill="#d9ff43"/>
+  <path d="M172 176v44" stroke="#181713" stroke-width="4"/>
+  <g fill="#181713" font-family="monospace" font-size="23" font-weight="700" letter-spacing="1.2">
+    <text x="92" y="206" text-anchor="middle">KAIZEN</text>
+    <text x="195" y="206">SMALL STEPS, STEADY PROGRESS.</text>
+  </g>
+  <path d="M883 207h28v-9h28v-9h28" fill="none" stroke="#2949e8" stroke-width="4"/>
+</svg>
